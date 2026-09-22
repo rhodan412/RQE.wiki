@@ -1,0 +1,23 @@
+# Guided steps and waypoints
+
+## Follow a guided quest
+
+For quests with authored RQE guidance, the Quest Helper displays the current step and the surrounding step list. Read the step text for what to do and where to go. RQE may advance when the relevant quest progress changes. Completing part of an objective is not always the same as moving to the next RQE step.
+
+The optional **StepIndex Forward/Back Controls** in Frame Settings allow manual navigation. They are marked experimental in the addon; turn them on if you want to move between steps yourself, and check the active step after using them.
+
+## Waypoints and coordinates
+
+The focused quest can show map coordinates, a distance, and a waypoint for the next destination when that information is available. Some step text contains clickable coordinates that create a waypoint. Waypoints are guidance, not proof that a quest objective has been completed. If a quest has no authored location or the game cannot resolve one, RQE may have no direction to display.
+
+RQE can work alongside waypoint addons such as TomTom. If WaypointUI replaces RQE's chosen waypoint unexpectedly, see [Compatibility](https://github.com/rhodan412/RQE/wiki/Troubleshooting-and-Compatibility#known-addon-interactions).
+
+## Quest-aware buttons and macros
+
+Some guided steps provide a targeting or quest-item action. RQE's macro button can update when the relevant item becomes available; it may also show cooldown information. These actions depend on the quest and step, and protected game actions still require a player click. If a step has no applicable action, there may be no macro button to use.
+
+## Finding a group
+
+For eligible quests, RQE offers group-search controls from the quest interface. The available activity and results depend on World of Warcraft's group-finder data; not every quest has a matching listing.
+
+[Home](https://github.com/rhodan412/RQE/wiki) · [Quest Helper and Tracker](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker) · [Troubleshooting](https://github.com/rhodan412/RQE/wiki/Troubleshooting-and-Compatibility)
