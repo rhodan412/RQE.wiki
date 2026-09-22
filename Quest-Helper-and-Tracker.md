@@ -1,0 +1,30 @@
+# Quest Helper and Quest Tracker
+
+RQE's two main frames have different jobs:
+
+| Frame | Primary use |
+| --- | --- |
+| **Quest Helper** (`RQEFrame`) | Details and guidance for one focused or searched quest |
+| **Quest Tracker** (`RQEQuestFrame`) | An at-a-glance list of watched quests and their current progress |
+
+## Quest Helper
+
+The Quest Helper can show the quest name and ID, map and coordinate information, a description and objectives, a **Separate Focus** panel for the active step, and the quest's step list. What appears depends on the quest and available data.
+
+Supertracking a different quest changes the focus. You can also search for a quest, including one not in your log, to inspect available information. The **C** button clears the Quest Helper; it also closes a quest-linked NPC or object preview. Closing a preview with its own **X** does not clear the quest.
+
+## Quest Tracker
+
+The Quest Tracker shows watched quests in a compact list with progress and other available details. Use its search and filter controls to find a quest; **Restore** returns from a filtered view. The Quest Tracker and Quest Helper can be shown or hidden independently in settings.
+
+## Scrolling
+
+Use the mouse wheel over the Quest Helper to travel from the quest heading through objectives, the Separate Focus panel, and the steps below. With Azure & Gold enabled, a proportional **gold** thumb appears when there is content to scroll; drag it with the left mouse button as an alternative to the wheel.
+
+The Separate Focus panel has its own **blue** thumb when its content overflows. Drag that thumb to scroll *within the panel*. With the pointer over the panel, a plain mouse wheel continues the main Quest Helper scroll; hold **Alt**, **Ctrl**, or **Shift** while wheeling to scroll the panel itself. The Quest Tracker likewise has a gold draggable thumb for long lists. Empty content does not need a visible thumb. The themed thumb colors are hidden with the theme off.
+
+## Move, resize, or lock
+
+Drag a frame by its title area and resize it with its corner grip while unlocked. Right-click the Quest Helper or Quest Tracker to lock or unlock its **position and size** independently. Locking prevents mouse movement and resizing; it does not disable scrolling or the settings controls. You can still adjust position and size numerically in AddOn Settings or the standalone Config Window. Both frames default to unlocked, and their lock choices are saved with the RQE profile.
+
+[Home](https://github.com/rhodan412/RQE/wiki) · [Settings and controls](https://github.com/rhodan412/RQE/wiki/Settings-and-Controls) · [NPC and object previews](https://github.com/rhodan412/RQE/wiki/NPC-and-Object-Previews)
