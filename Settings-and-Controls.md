@@ -1,0 +1,35 @@
+# Settings and controls
+
+RQE offers both a registered **AddOn Settings** page and a separate **Config Window**. The Config Window is always styled in Azure & Gold; the in-game frames can use that theme or the basic appearance.
+
+## Open settings
+
+- Type `/rqe config` to open the registered settings panel.
+- Right-click the minimap button or Data Broker launcher and choose **AddOn Settings** or **Config Window**.
+- Shift-right-click the minimap button or Data Broker launcher to open AddOn Settings directly.
+
+## Common choices
+
+| Goal | Setting or control |
+| --- | --- |
+| Show or hide a main frame | General Settings: Quest Helper or Quest Tracker visibility |
+| Hide an unused frame | General Settings: hide the Helper or Tracker when empty |
+| Change the visual style | Frame Settings: **Azure & Gold RQE Theme**; reload the UI when prompted |
+| Prevent accidental movement | Right-click each frame to lock position and size, or use the matching Frame Settings controls |
+| Change location or dimensions | Frame Settings: screen anchor, offsets, width, and height |
+| Change preview behavior | Frame Settings: Creature and Object Preview visibility, anchor, offsets, and size |
+| Move through steps manually | Frame Settings: experimental StepIndex Forward/Back Controls |
+| Adjust text | Font Settings |
+| Use a different saved setup | Profiles |
+
+The Quest Helper and Quest Tracker lock independently and default to unlocked. Locking blocks dragging and mouse resizing, but numeric position and size settings remain usable. Lock choices are saved in RQE's profile data with the other settings.
+
+## Scrollbars and theme
+
+With Azure & Gold active, long content gets narrow, draggable colored scroll thumbs: gold on the Quest Helper and Quest Tracker, blue inside Separate Focus. The thumb length reflects how much of the content is visible, with a minimum grab size. The standalone Config Window has a gold thumb regardless of the theme chosen for the other frames. Mouse-wheel scrolling works as well. The colored thumbs do not appear for empty content, and the Quest Helper/Separate Focus themed thumbs are hidden in the basic appearance.
+
+## Launcher controls
+
+The minimap button and a compatible Data Broker display offer the same main actions: left-click toggles frames, right-click opens a menu, shift-left-click toggles the Debug Log, and shift-right-click opens AddOn Settings. You can show or hide the minimap button and adjust its position in General Settings.
+
+[Home](https://github.com/rhodan412/RQE/wiki) · [Getting started](https://github.com/rhodan412/RQE/wiki/Getting-Started) · [Troubleshooting](https://github.com/rhodan412/RQE/wiki/Troubleshooting-and-Compatibility)
