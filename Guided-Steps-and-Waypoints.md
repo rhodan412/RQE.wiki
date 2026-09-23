@@ -10,6 +10,10 @@ The optional **StepIndex Forward/Back Controls** in Frame Settings allow manual 
 
 The focused quest can show map coordinates, a distance, and a waypoint for the next destination when that information is available. Some step text contains clickable coordinates that create a waypoint. Waypoints are guidance, not proof that a quest objective has been completed. If a quest has no authored location or the game cannot resolve one, RQE may have no direction to display.
 
+![RQE on-screen waypoint arrow, Quest Helper coordinates, and TomTom setting](https://github.com/user-attachments/assets/cdc91b10-1059-48d5-be92-7de4330e2da6)
+
+*The on-screen arrow and distance point toward the authored step location. The Quest Helper shows its map and coordinates; TomTom waypoints can be enabled in General Settings.*
+
 RQE can work alongside waypoint addons such as TomTom. If WaypointUI replaces RQE's chosen waypoint unexpectedly, see [Compatibility](https://github.com/rhodan412/RQE/wiki/Troubleshooting-and-Compatibility#known-addon-interactions).
 
 ## Quest-aware buttons and macros
