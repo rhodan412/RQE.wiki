@@ -1,6 +1,10 @@
 # NPC and object previews
 
-Some authored quest steps highlight an NPC or object name. Hover the highlighted text in the Quest Helper or Separate Focus panel to open a preview beside the quest guidance. This is meant to help you recognize what to find in the world; not every linked name has a preview.
+Some authored quest steps highlight an NPC or object name. Hover the highlighted text in the Quest Helper or Separate Focus panel to open a preview beside the quest guidance. This helps you recognize what to find in the world; not every linked name has a preview.
+
+![Examples of RQE object and NPC preview windows](https://github.com/user-attachments/assets/971e4536-0a6a-405c-a054-eb6049097337)
+
+*The South Point Station Valve object preview and The Grinder NPC model, shown beside their quest step.*
 
 ## Using the preview window
 
@@ -13,7 +17,7 @@ The preview normally closes when the active quest step changes, you focus anothe
 
 ## Object names and IDs
 
-An object link's wording is chosen to make the quest instruction readable. The preview title comes from the descriptive name of RQE's bundled image, so it can differ from the highlighted words in the step. For example, a step might say **[parts on the ground]**, while the preview is titled **Fizzcrank Spare Parts** and shows its official numeric object ID.
+An object link's wording is chosen to make the quest instruction readable. The preview title comes from the descriptive name of RQE's bundled image, so it can differ from the highlighted words in the step. For example, a step might say **[parts on the ground]**, while the preview is titled **Fizzcrank Spare Parts** and shows its numeric object ID.
 
 Author-defined object keys beginning with a letter are only image identifiers. RQE hides those keys in the preview title. They are not Blizzard object IDs.
 
