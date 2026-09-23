@@ -24,6 +24,10 @@ RQE offers both a registered **AddOn Settings** page and a separate **Config Win
 
 The Quest Helper and Quest Tracker lock independently and default to unlocked. Locking blocks dragging and mouse resizing, but numeric position and size settings remain usable. Lock choices are saved in RQE's profile data with the other settings.
 
+The Config Window examples below show frame and preview layout, font presets, and profiles. The screenshots are from the Azure & Gold interface; available settings may vary by client.
+
+![RQE frame, font, and profile configuration examples](https://github.com/user-attachments/assets/c581fe08-874f-4eae-8009-19be32341c67)
+
 ## Scrollbars and theme
 
 With Azure & Gold active, long content gets narrow, draggable colored scroll thumbs: gold on the Quest Helper and Quest Tracker, blue inside Separate Focus. The thumb length reflects how much of the content is visible, with a minimum grab size. The standalone Config Window has a gold thumb regardless of the theme chosen for the other frames. Mouse-wheel scrolling works as well. The colored thumbs do not appear for empty content, and the Quest Helper/Separate Focus themed thumbs are hidden in the basic appearance.
