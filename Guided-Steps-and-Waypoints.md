@@ -14,7 +14,15 @@ RQE can work alongside waypoint addons such as TomTom. If WaypointUI replaces RQ
 
 ## Quest-aware buttons and macros
 
-Some guided steps provide a targeting or quest-item action. RQE's macro button can update when the relevant item becomes available; it may also show cooldown information. These actions depend on the quest and step, and protected game actions still require a player click. If a step has no applicable action, there may be no macro button to use.
+Some guided steps provide a targeting or quest-item action. RQE's macro button can update when the relevant item becomes available; it may also show cooldown information. These actions depend on the quest and step, and protected game actions still require a player click. If a step has no applicable action, there may be no macro button to use. The examples below show two different quests: an extra action button and a targeting macro.
+
+![RQE quest-aware action button and macro examples](https://github.com/user-attachments/assets/3888da5b-bb78-47b0-945a-05cb60ac7fe8)
+
+## Interactive item and spell links
+
+Highlighted item and spell names in step text can show their in-game tooltip when hovered, helping you identify the item to obtain or the action to use. The image pairs a guided step with its item and spell tooltips.
+
+![RQE linked quest items and spells with tooltips](https://github.com/user-attachments/assets/f011e2db-743d-48ae-9eca-1edbd8d85522)
 
 ## Finding a group
 
