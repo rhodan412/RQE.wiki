@@ -23,9 +23,17 @@ The Quest Tracker shows watched quests in a compact list with progress and other
 
 ![RQE tracker search, quest filters, and Wowhead reference link](https://github.com/user-attachments/assets/724f5e10-c713-48fb-8f85-d0474501921d)
 
+### Collapse tracker sections
+
+Click the chevron on a section header to collapse its contents to a single header; click it again to expand. Campaign/Meta, Normal Quests, World Quests, Bonus Objectives, Task Quests, Profession, and Achievements can be controlled independently. Scenario has no section chevron. Other visible sections move up to fill the space, and each section remembers its state in the active profile. The Quest Tracker header has a separate control for minimizing the entire frame.
+
+[![Quest Tracker sections collapsed and selectively expanded](https://github.com/user-attachments/assets/929ebc88-6247-4b11-ae5f-21711d62f34d)](https://github.com/user-attachments/assets/929ebc88-6247-4b11-ae5f-21711d62f34d)
+
+To change which section appears first, use [Frame Settings → Tracker Section Order](https://github.com/rhodan412/RQE/wiki/Settings-and-Controls#tracker-section-order). Move sections with **Up** and **Down**, or restore the original order.
+
 ### Tracked profession recipes
 
-The **Profession** section sits above **Achievements** and lists each tracked recipe with its required materials and the amounts you have. Material counts turn green when you have enough to craft one recipe. Totals include usable material qualities in your bags and available banks. A tracked recipe keeps the Quest Tracker visible even when you are watching no quests or achievements.
+In the default order, **Profession** sits above **Achievements** and lists each tracked recipe with its required materials and the amounts you have. Material counts turn green when you have enough to craft one recipe. Totals include usable material qualities in your bags and available banks. A tracked recipe keeps the Quest Tracker visible even when you are watching no quests or achievements.
 
 [![Tracked recipe materials and tooltips](https://github.com/user-attachments/assets/5111b1d2-c409-46fc-a07d-f1b751857e16)](https://github.com/user-attachments/assets/5111b1d2-c409-46fc-a07d-f1b751857e16)
 
