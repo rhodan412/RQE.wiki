@@ -17,6 +17,7 @@ RQE offers both a registered **AddOn Settings** page and a separate **Config Win
 | Change the visual style | Frame Settings: **Azure & Gold RQE Theme**; reload the UI when prompted |
 | Prevent accidental movement | Right-click each frame to lock position and size, or use the matching Frame Settings controls |
 | Change location or dimensions | Frame Settings: screen anchor, offsets, width, and height |
+| Reorder Quest Tracker sections | Frame Settings: **Tracker Section Order**; use **Up**, **Down**, or **Restore default order** |
 | Change preview behavior | Frame Settings: Creature and Object Preview visibility, anchor, offsets, and size |
 | Move through steps manually | Frame Settings: experimental StepIndex Forward/Back Controls |
 | Adjust text | Font Settings |
@@ -27,6 +28,14 @@ The Quest Helper and Quest Tracker lock independently and default to unlocked. L
 The Config Window examples below show frame and preview layout, font presets, and profiles. The screenshots are from the Azure & Gold interface; available settings may vary by client.
 
 ![RQE frame, font, and profile configuration examples](https://github.com/user-attachments/assets/c581fe08-874f-4eae-8009-19be32341c67)
+
+## Tracker section order
+
+Open **Frame Settings → Tracker Section Order** in either settings interface. Use **Up** and **Down** to rearrange Scenario, Campaign/Meta, Normal Quests, World Quests, Bonus Objectives, Task Quests, Profession, and Achievements. Changes apply immediately and are saved with the active profile. **Restore default order** returns to the original arrangement.
+
+[![Tracker Section Order controls in Frame Settings](https://github.com/user-attachments/assets/4accc760-63f2-45f7-8eab-6bbd5bb937b2)](https://github.com/user-attachments/assets/4accc760-63f2-45f7-8eab-6bbd5bb937b2)
+
+Each Tracker section except Scenario also has a header chevron to collapse or expand its contents independently. See [Quest Helper and Tracker](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker#collapse-tracker-sections) for an illustrated example.
 
 ## Scrollbars and theme
 
