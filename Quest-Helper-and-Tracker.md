@@ -1,3 +1,5 @@
+
+
 # Quest Helper and Quest Tracker
 
 RQE's two main frames have different jobs:
@@ -5,7 +7,7 @@ RQE's two main frames have different jobs:
 | Frame | Primary use |
 | --- | --- |
 | **Quest Helper** (`RQEFrame`) | Details and guidance for one focused or searched quest |
-| **Quest Tracker** (`RQEQuestFrame`) | An at-a-glance list of watched quests and their current progress |
+| **Quest Tracker** (`RQEQuestFrame`) | Watched quests, tracked profession recipes, and achievement progress |
 
 ## Quest Helper
 
@@ -20,6 +22,22 @@ Supertracking a different quest changes the focus. You can also search for a que
 The Quest Tracker shows watched quests in a compact list with progress and other available details. Use its search and filter controls to find a quest; **Restore** returns from a filtered view. The Quest Tracker and Quest Helper can be shown or hidden independently in settings. The example below also shows a Wowhead link from a quest context menu; see [Quest lookup and reference links](https://github.com/rhodan412/RQE/wiki/Guided-Steps-and-Waypoints#quest-lookup-and-reference-links) for the copy-to-browser workflow.
 
 ![RQE tracker search, quest filters, and Wowhead reference link](https://github.com/user-attachments/assets/724f5e10-c713-48fb-8f85-d0474501921d)
+
+### Tracked profession recipes
+
+The **Profession** section sits above **Achievements** and lists each tracked recipe with its required materials and the amounts you have. Material counts turn green when you have enough to craft one recipe. Totals include usable material qualities in your bags and available banks. A tracked recipe keeps the Quest Tracker visible even when you are watching no quests or achievements.
+
+[![Tracked recipe materials and tooltips](https://github.com/user-attachments/assets/5111b1d2-c409-46fc-a07d-f1b751857e16)](https://github.com/user-attachments/assets/5111b1d2-c409-46fc-a07d-f1b751857e16)
+
+Hover a recipe title or ingredient for item details. Click either to open the profession recipe; unlearned recipes can be inspected too. **Shift+left-click** either to stop tracking that recipe.
+
+### Tracked achievements
+
+The **Achievements** section shows each tracked achievement's criteria. Numeric objectives include both current/required progress and the objective text, while achievements without usable criterion text show their description. Completed criteria appear in green. Hover a title for its achievement tooltip, including category, icon, and completed-criteria summary. Click the title to open the achievement, or **Shift+left-click** it to stop tracking in RQE.
+
+[![Achievement criteria, numeric progress, and description fallback](https://github.com/user-attachments/assets/58bd5a83-16cb-421d-9966-ae23efdc2240)](https://github.com/user-attachments/assets/58bd5a83-16cb-421d-9966-ae23efdc2240)
+
+The criteria list stays scrollable even for longer achievements. The feature image shows completed raid criteria in green and unfinished criteria in white.
 
 ## Scrolling
 
