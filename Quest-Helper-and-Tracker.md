@@ -7,7 +7,7 @@ RQE's two main frames have different jobs:
 | Frame | Primary use |
 | --- | --- |
 | **Quest Helper** (`RQEFrame`) | Details and guidance for one focused or searched quest |
-| **Quest Tracker** (`RQEQuestFrame`) | Watched quests, tracked profession recipes, and achievement progress |
+| **Quest Tracker** (`RQEQuestFrame`) | Watched quests, live scenario stages, tracked profession recipes, and achievement progress |
 
 ## Quest Helper
 
@@ -22,6 +22,18 @@ Supertracking a different quest changes the focus. You can also search for a que
 The Quest Tracker shows watched quests in a compact list with progress and other available details. Use its search and filter controls to find a quest; **Restore** returns from a filtered view. The Quest Tracker and Quest Helper can be shown or hidden independently in settings. The example below also shows a Wowhead link from a quest context menu; see [Quest lookup and reference links](https://github.com/rhodan412/RQE/wiki/Guided-Steps-and-Waypoints#quest-lookup-and-reference-links) for the copy-to-browser workflow.
 
 ![RQE tracker search, quest filters, and Wowhead reference link](https://github.com/user-attachments/assets/724f5e10-c713-48fb-8f85-d0474501921d)
+
+### Live scenario stages
+
+On Retail, RQE can show Blizzard's live scenario stage widgets inside the Quest Tracker's **Scenario** section. With **Mythic/Scenario Mode** off (the default for new profiles), Torghast shows its floor, deaths, Phantasma, and Anima Powers; timed events such as Superbloom show the current stage countdown and objective; and Delves show the current stage, objectives, and a progress bar when that stage provides weighted progress. The three examples below are from separate activities.
+
+[![RQE Scenario Tracker showing Torghast, Superbloom, and Delves](https://github.com/user-attachments/assets/27f38b07-570e-460c-815c-e6d714e454ea)](https://github.com/user-attachments/assets/27f38b07-570e-460c-815c-e6d714e454ea)
+
+Hover Torghast powers or Delve stage icons for Blizzard's tooltips. The Torghast Anima Powers control also opens its power list; the examples below show the flyout and Delve tooltips.
+
+[![Scenario tooltips and Torghast Anima Powers flyout](https://github.com/user-attachments/assets/91a1c50d-9b3f-4ee2-8130-e284afb16c75)](https://github.com/user-attachments/assets/91a1c50d-9b3f-4ee2-8130-e284afb16c75)
+
+During Mythic+ runs, this section can also show the run countdown, keystone and affixes, and death penalty. Turn on **Mythic/Scenario Mode** if you prefer Blizzard's Objective Tracker during scenarios instead; RQE restores its normal tracker afterward. See [Settings and controls](https://github.com/rhodan412/RQE/wiki/Settings-and-Controls) for that choice.
 
 ### Collapse tracker sections
 
