@@ -18,6 +18,7 @@ RQE offers both a registered **AddOn Settings** page and a separate **Config Win
 | Prevent accidental movement | Right-click each frame to lock position and size, or use the matching Frame Settings controls |
 | Change location or dimensions | Frame Settings: screen anchor, offsets, width, and height |
 | Reorder Quest Tracker sections | Frame Settings: **Tracker Section Order**; use **Up**, **Down**, or **Restore default order** |
+| Choose the tracker used in scenarios | Frame Settings: **Mythic/Scenario Mode** |
 | Change preview behavior | Frame Settings: Creature and Object Preview visibility, anchor, offsets, and size |
 | Move through steps manually | Frame Settings: experimental StepIndex Forward/Back Controls |
 | Adjust text | Font Settings |
@@ -36,6 +37,10 @@ Open **Frame Settings → Tracker Section Order** in either settings interface. 
 [![Tracker Section Order controls in Frame Settings](https://github.com/user-attachments/assets/4accc760-63f2-45f7-8eab-6bbd5bb937b2)](https://github.com/user-attachments/assets/4accc760-63f2-45f7-8eab-6bbd5bb937b2)
 
 Each Tracker section except Scenario also has a header chevron to collapse or expand its contents independently. See [Quest Helper and Tracker](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker#collapse-tracker-sections) for an illustrated example.
+
+## Scenario tracker choice
+
+**Frame Settings → Mythic/Scenario Mode** chooses the tracker used in scenarios, including Mythic dungeons. Leave it unchecked (the default for new profiles) to keep RQE's Quest Tracker active and show supported live stage widgets in its **Scenario** section. Check it to use Blizzard's Objective Tracker during scenarios; RQE returns to its usual tracker afterward. This choice is saved with the active profile. See the [illustrated scenario guide](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker#live-scenario-stages) for Torghast, Superbloom, and Delve examples.
 
 ## Scrollbars and theme
 
