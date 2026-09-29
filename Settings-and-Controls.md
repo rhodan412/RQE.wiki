@@ -34,7 +34,7 @@ The Config Window examples below show frame and preview layout, font presets, an
 
 Open **Frame Settings → Tracker Section Order** in either settings interface. Use **Up** and **Down** to rearrange Scenario, Campaign/Meta, Normal Quests, World Quests, Bonus Objectives, Task Quests, Profession, and Achievements. Changes apply immediately and are saved with the active profile. **Restore default order** returns to the original arrangement.
 
-[![Tracker Section Order controls in Frame Settings](https://github.com/user-attachments/assets/4accc760-63f2-45f7-8eab-6bbd5bb937b2)](https://github.com/user-attachments/assets/4accc760-63f2-45f7-8eab-6bbd5bb937b2)
+[![Tracker Section Order controls in Frame Settings](https://github.com/user-attachments/assets/de5a23fb-22de-49dd-b6a5-9f78a87f2543)](https://github.com/user-attachments/assets/de5a23fb-22de-49dd-b6a5-9f78a87f2543)
 
 Each Tracker section except Scenario also has a header chevron to collapse or expand its contents independently. See [Quest Helper and Tracker](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker#collapse-tracker-sections) for an illustrated example.
 
