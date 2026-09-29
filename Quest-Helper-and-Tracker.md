@@ -25,15 +25,21 @@ The Quest Tracker shows watched quests in a compact list with progress and other
 
 ### Live scenario stages
 
-On Retail, RQE can show Blizzard's live scenario stage widgets inside the Quest Tracker's **Scenario** section. With **Mythic/Scenario Mode** off (the default for new profiles), Torghast shows its floor, deaths, Phantasma, and Anima Powers; timed events such as Superbloom show the current stage countdown and objective; and Delves show the current stage, objectives, and a progress bar when that stage provides weighted progress. The three examples below are from separate activities.
+On Retail, RQE shows Blizzard's live stage widgets inside the Quest Tracker's **Scenario** section when **Mythic/Scenario Mode** is off (the default for new profiles). With Azure & Gold enabled, each activity gets a distinct stage background while its live information stays readable: Torghast shows its floor, deaths, Phantasma, and Anima Powers; timed events such as Superbloom show the current stage countdown and objective; and Delves show their tier, objectives, and weighted progress when available. The panel below combines screenshots from three separate activities.
 
-[![RQE Scenario Tracker showing Torghast, Superbloom, and Delves](https://github.com/user-attachments/assets/27f38b07-570e-460c-815c-e6d714e454ea)](https://github.com/user-attachments/assets/27f38b07-570e-460c-815c-e6d714e454ea)
+[![Azure and Gold scenario artwork for Torghast, Superbloom, and Delves](https://github.com/user-attachments/assets/f7167d1c-0277-4e54-8b86-1539711785ee)](https://github.com/user-attachments/assets/f7167d1c-0277-4e54-8b86-1539711785ee)
 
-Hover Torghast powers or Delve stage icons for Blizzard's tooltips. The Torghast Anima Powers control also opens its power list; the examples below show the flyout and Delve tooltips.
+Hover Torghast powers or Delve stage icons for Blizzard's details. The Torghast **Anima Powers** control opens the power list. During Mythic+ runs, this section can also show the run countdown, keystone and affixes, and death penalty. Enable **Mythic/Scenario Mode** if you prefer Blizzard's Objective Tracker during scenarios; RQE restores its tracker afterward. For the smoothest transition into and out of scenarios, we recommend leaving that option off and using RQE's Scenario section. See [Settings and controls](https://github.com/rhodan412/RQE/wiki/Settings-and-Controls) for the setting.
 
-[![Scenario tooltips and Torghast Anima Powers flyout](https://github.com/user-attachments/assets/91a1c50d-9b3f-4ee2-8130-e284afb16c75)](https://github.com/user-attachments/assets/91a1c50d-9b3f-4ee2-8130-e284afb16c75)
+### Dungeon cards by difficulty
 
-During Mythic+ runs, this section can also show the run countdown, keystone and affixes, and death penalty. Turn on **Mythic/Scenario Mode** if you prefer Blizzard's Objective Tracker during scenarios instead; RQE restores its normal tracker afterward. See [Settings and controls](https://github.com/rhodan412/RQE/wiki/Settings-and-Controls) for that choice.
+The Azure & Gold stage card uses different artwork for **Follower**, **Normal**, and **Heroic** dungeons. Each of these cards has a difficulty badge. **Mythic 0** and **Mythic+** both retain Blizzard's simpler card and have no added difficulty badge, keeping the name, timer, and run icons clear. The Mythic 0 tile below shows that shared Blizzard background; it is not a Mythic+ run screenshot.
+
+[![Follower, Normal, Heroic, and Mythic 0 dungeon cards in RQE](https://github.com/user-attachments/assets/396c5df0-73f9-4e5d-91af-1a4dc6388dff)](https://github.com/user-attachments/assets/396c5df0-73f9-4e5d-91af-1a4dc6388dff)
+
+Hover the badge in a Follower, Normal, or Heroic dungeon to see its difficulty and player-count details. Follower identifies the mode as **Follower Dungeon**; Normal and Heroic use Blizzard-style difficulty and group-size tooltips. The examples below pair each hovered badge with its tooltip.
+
+[![Follower, Normal, and Heroic dungeon difficulty badge hover tooltips](https://github.com/user-attachments/assets/d84fcec0-4c54-45ee-9b3a-9141a14be382)](https://github.com/user-attachments/assets/d84fcec0-4c54-45ee-9b3a-9141a14be382)
 
 ### Collapse tracker sections
 
