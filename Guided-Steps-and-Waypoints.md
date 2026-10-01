@@ -34,6 +34,8 @@ For eligible quests, RQE offers group-search controls from the quest interface. 
 
 ## Quest lookup and reference links
 
-Right-click the Quest Helper while a quest is displayed for options such as **View Quest**, **Show Wowhead Link**, and **Search Warcraft Wiki**. RQE shows the web address in an in-game text field: select it and press **Ctrl+C** to copy it into your browser. **Print Questline** appears when the game provides quest-line information. [Watch the quest lookup demonstration](https://www.youtube.com/watch?v=0jAIiBSai3I).
+Right-click a quest in the Quest Helper or Quest Tracker for **Show Wowhead Link** and **Search Warcraft Wiki**. RQE opens a movable in-game dialog with the quest name and a focused, selected address: press **Ctrl+C** to copy it into your browser. Press **Escape** or the **X** to close the dialog. Other available actions, such as **View Quest** and **Print Questline**, depend on the quest and game data. [Watch the quest lookup demonstration](https://www.youtube.com/watch?v=0jAIiBSai3I).
+
+[![RQE Wowhead and Warcraft Wiki copy dialogs](https://github.com/user-attachments/assets/6c8648f6-c208-40b9-bdca-aa2f6927d118)](https://github.com/user-attachments/assets/6c8648f6-c208-40b9-bdca-aa2f6927d118)
 
 [Home](https://github.com/rhodan412/RQE/wiki) · [Quest Helper and Tracker](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker) · [Troubleshooting](https://github.com/rhodan412/RQE/wiki/Troubleshooting-and-Compatibility)
