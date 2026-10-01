@@ -23,11 +23,19 @@ The Quest Tracker shows watched quests in a compact list with progress and other
 
 ![RQE tracker search, quest filters, and Wowhead reference link](https://github.com/user-attachments/assets/724f5e10-c713-48fb-8f85-d0474501921d)
 
+### Quest Tracker filters
+
+The filter button opens a compact menu for common tracking choices. **More filters** opens the zone, quest-type, and quest-line choices; **Contribution** appears when RQE Contribution is loaded. The menu and its nested flyouts show quest counts where available.
+
+[![RQE Quest Tracker filter menu](https://github.com/user-attachments/assets/66b316ab-a766-446a-b285-a2bfae439bb8)](https://github.com/user-attachments/assets/66b316ab-a766-446a-b285-a2bfae439bb8)
+
+[![RQE Quest Tracker filter flyouts](https://github.com/user-attachments/assets/989ddfc5-667f-4f71-bd9f-afe60e834749)](https://github.com/user-attachments/assets/989ddfc5-667f-4f71-bd9f-afe60e834749)
+
 ### Live scenario stages
 
 On Retail, RQE shows Blizzard's live stage widgets inside the Quest Tracker's **Scenario** section when **Mythic/Scenario Mode** is off (the default for new profiles). With Azure & Gold enabled, each activity gets a distinct stage background while its live information stays readable: Torghast shows its floor, deaths, Phantasma, and Anima Powers; timed events such as Superbloom show the current stage countdown and objective; and Delves show their tier, objectives, and weighted progress when available. The panel below combines screenshots from three separate activities.
 
-[![Azure and Gold scenario artwork for Torghast, Superbloom, and Delves](https://github.com/user-attachments/assets/863998cf-7e6e-4cca-8fc6-2dd54702d3bf)](https://github.com/user-attachments/assets/863998cf-7e6e-4cca-8fc6-2dd54702d3bf)
+[![Azure and Gold scenario artwork for Torghast, Superbloom, and Delves](https://github.com/user-attachments/assets/dc222588-1155-43be-92fd-ccd6ebb4c2c4)](https://github.com/user-attachments/assets/dc222588-1155-43be-92fd-ccd6ebb4c2c4)
 
 Hover Torghast powers or Delve stage icons for Blizzard's details. The Torghast **Anima Powers** control opens the power list. During Mythic+ runs, this section can also show the run countdown, keystone and affixes, and death penalty. Enable **Mythic/Scenario Mode** if you prefer Blizzard's Objective Tracker during scenarios; RQE restores its tracker afterward. For the smoothest transition into and out of scenarios, we recommend leaving that option off and using RQE's Scenario section. See [Settings and controls](https://github.com/rhodan412/RQE/wiki/Settings-and-Controls) for the setting.
 
@@ -35,11 +43,57 @@ Hover Torghast powers or Delve stage icons for Blizzard's details. The Torghast 
 
 The Azure & Gold stage card uses different artwork for **Follower**, **Normal**, and **Heroic** dungeons. Each of these cards has a difficulty badge. **Mythic 0** and **Mythic+** both retain Blizzard's simpler card and have no added difficulty badge, keeping the name, timer, and run icons clear. The Mythic 0 tile below shows that shared Blizzard background; it is not a Mythic+ run screenshot.
 
-[![Follower, Normal, Heroic, and Mythic 0 dungeon cards in RQE](https://github.com/user-attachments/assets/c76d6f64-2684-47e0-9edf-6e23b3854103)](https://github.com/user-attachments/assets/c76d6f64-2684-47e0-9edf-6e23b3854103)
+[![Follower, Normal, Heroic, and Mythic 0 dungeon cards in RQE](https://github.com/user-attachments/assets/fdbad68e-5a98-448f-8dcc-776951eb2245)](https://github.com/user-attachments/assets/fdbad68e-5a98-448f-8dcc-776951eb2245)
 
 Hover the badge in a Follower, Normal, or Heroic dungeon to see its difficulty and player-count details. Follower identifies the mode as **Follower Dungeon**; Normal and Heroic use Blizzard-style difficulty and group-size tooltips. The examples below pair each hovered badge with its tooltip.
 
-[![Follower, Normal, and Heroic dungeon difficulty badge hover tooltips](https://github.com/user-attachments/assets/0d22f26b-a97a-4ecb-8ef2-9dfd11b1b1a2)](https://github.com/user-attachments/assets/0d22f26b-a97a-4ecb-8ef2-9dfd11b1b1a2)
+[![Follower, Normal, and Heroic dungeon difficulty badge hover tooltips](https://github.com/user-attachments/assets/8f969fe9-807e-4741-acde-6b7698c7ff09)](https://github.com/user-attachments/assets/8f969fe9-807e-4741-acde-6b7698c7ff09)
+
+### Azure & Gold card-style gallery
+
+Each activity has its own artwork choices under **Themes**. Open a gallery to compare every style; the default for a new profile and that activity’s **Reset** button is named below. Mythic dungeon cards keep Blizzard’s artwork.
+
+<details>
+<summary>Follower dungeons — default: Gathered Camp</summary>
+
+[![Azure & Gold follower dungeons card styles](https://github.com/user-attachments/assets/51e975e0-031e-4b7c-bbaa-027bd9593078)](https://github.com/user-attachments/assets/51e975e0-031e-4b7c-bbaa-027bd9593078)
+
+</details>
+
+<details>
+<summary>Normal dungeons — default: Moonlit Passage</summary>
+
+[![Azure & Gold normal dungeons card styles](https://github.com/user-attachments/assets/204b86af-eef1-44cb-b0e8-8f0afa3552d8)](https://github.com/user-attachments/assets/204b86af-eef1-44cb-b0e8-8f0afa3552d8)
+
+</details>
+
+<details>
+<summary>Heroic dungeons — default: Sunward Citadel</summary>
+
+[![Azure & Gold heroic dungeons card styles](https://github.com/user-attachments/assets/d4155ed5-d02c-4ec8-a1a3-3cee73eb31e9)](https://github.com/user-attachments/assets/d4155ed5-d02c-4ec8-a1a3-3cee73eb31e9)
+
+</details>
+
+<details>
+<summary>Timed scenarios — default: Hourglass Sands</summary>
+
+[![Azure & Gold timed scenarios card styles](https://github.com/user-attachments/assets/be152f2e-8fd0-4ca1-9e95-3a37115a41f0)](https://github.com/user-attachments/assets/be152f2e-8fd0-4ca1-9e95-3a37115a41f0)
+
+</details>
+
+<details>
+<summary>Delves — default: Gilded Slate</summary>
+
+[![Azure & Gold delves card styles](https://github.com/user-attachments/assets/c329e556-a052-4698-8ed0-90418393189a)](https://github.com/user-attachments/assets/c329e556-a052-4698-8ed0-90418393189a)
+
+</details>
+
+<details>
+<summary>Torghast — default: Veiled Souls</summary>
+
+[![Azure & Gold torghast card styles](https://github.com/user-attachments/assets/1b5c38ad-a36d-42f9-b25a-3256949358b3)](https://github.com/user-attachments/assets/1b5c38ad-a36d-42f9-b25a-3256949358b3)
+
+</details>
 
 ### Collapse tracker sections
 
