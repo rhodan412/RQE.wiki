@@ -14,7 +14,8 @@ RQE offers both a registered **AddOn Settings** page and a separate **Config Win
 | --- | --- |
 | Show or hide a main frame | General Settings: Quest Helper or Quest Tracker visibility |
 | Hide an unused frame | General Settings: hide the Helper or Tracker when empty |
-| Change the visual style | Frame Settings: **Azure & Gold RQE Theme**; reload the UI when prompted |
+| Change the visual style | **Themes**: choose Basic or Azure & Gold; the choice applies immediately, or after combat ends |
+| Choose activity card artwork | **Themes → Azure & Gold card styles**: pick a style for each activity or use its **Reset** button |
 | Prevent accidental movement | Right-click each frame to lock position and size, or use the matching Frame Settings controls |
 | Change location or dimensions | Frame Settings: screen anchor, offsets, width, and height |
 | Reorder Quest Tracker sections | Frame Settings: **Tracker Section Order**; use **Up**, **Down**, or **Restore default order** |
@@ -29,6 +30,16 @@ The Quest Helper and Quest Tracker lock independently and default to unlocked. L
 The Config Window examples below show frame and preview layout, font presets, and profiles. The screenshots are from the Azure & Gold interface; available settings may vary by client.
 
 ![RQE frame, font, and profile configuration examples](https://github.com/user-attachments/assets/c581fe08-874f-4eae-8009-19be32341c67)
+
+## Themes and card styles
+
+Open **Themes** from AddOn Settings or the Config Window to choose **Basic** or **Azure & Gold**. The two previews show the Quest Helper and Tracker in each theme. Switching themes updates the visible frames without a UI reload; if you are in combat, the change applies when combat ends. The choice belongs to the active profile.
+
+[![RQE Basic and Azure & Gold theme comparison](https://github.com/user-attachments/assets/0c6e9d43-cab9-4af3-acdb-e240cc3edbee)](https://github.com/user-attachments/assets/0c6e9d43-cab9-4af3-acdb-e240cc3edbee)
+
+With Azure & Gold selected, the Themes page also shows separate card-style controls for Follower, Normal, and Heroic dungeons, timed scenarios, Delves, and Torghast. Each group previews its selected artwork and has its own **Reset** button. These choices are saved with the profile; [compare all card styles in the Tracker gallery](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker#azure--gold-card-style-gallery).
+
+[![RQE Azure & Gold card-style settings](https://github.com/user-attachments/assets/a6524991-d724-4ec9-a811-b83621a12e1e)](https://github.com/user-attachments/assets/a6524991-d724-4ec9-a811-b83621a12e1e)
 
 ## Tracker section order
 
