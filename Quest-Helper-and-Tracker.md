@@ -21,7 +21,7 @@ Supertracking a different quest changes the focus. You can also search for a que
 
 The Quest Tracker shows watched quests in a compact list with progress and other available details. Use its search and filter controls to find a quest; **Restore** returns from a filtered view. The Quest Tracker and Quest Helper can be shown or hidden independently in settings. The example below also shows a Wowhead link from a quest context menu; see [Quest lookup and reference links](https://github.com/rhodan412/RQE/wiki/Guided-Steps-and-Waypoints#quest-lookup-and-reference-links) for the copy-to-browser workflow.
 
-![RQE tracker search, quest filters, and Wowhead reference link](https://github.com/user-attachments/assets/724f5e10-c713-48fb-8f85-d0474501921d)
+![RQE tracker search, quest filters, and Wowhead reference link](https://github.com/user-attachments/assets/8de2b4cc-f292-4891-bacc-fde4502b1968)
 
 ### Quest Tracker filters
 
