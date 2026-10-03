@@ -15,13 +15,13 @@ The Quest Helper can show the quest name and ID, map and coordinate information,
 
 Supertracking a different quest changes the focus. You can also search for a quest, including one not in your log, to inspect available information. The **C** button clears the Quest Helper; it also closes a quest-linked NPC or object preview. Closing a preview with its own **X** does not clear the quest.
 
-![RQE quest tooltip, Quest Helper, and scrollable step guidance](https://github.com/user-attachments/assets/f33a2a80-4a93-4899-b87f-e249385b6d51)
+![RQE quest tooltip, Quest Helper, and scrollable step guidance](https://github.com/user-attachments/assets/82d1af4a-d075-4b2f-a67d-d61a340f05e9)
 
 ## Quest Tracker
 
 The Quest Tracker shows watched quests in a compact list with progress and other available details. Use its search and filter controls to find a quest; **Restore** returns from a filtered view. The Quest Tracker and Quest Helper can be shown or hidden independently in settings. The example below also shows a Wowhead link from a quest context menu; see [Quest lookup and reference links](https://github.com/rhodan412/RQE/wiki/Guided-Steps-and-Waypoints#quest-lookup-and-reference-links) for the copy-to-browser workflow.
 
-![RQE tracker search, quest filters, and Wowhead reference link](https://github.com/user-attachments/assets/8de2b4cc-f292-4891-bacc-fde4502b1968)
+![RQE tracker search, quest filters, and Wowhead reference link](https://github.com/user-attachments/assets/f9faa7fc-4b6e-4a00-b5a6-ad1a5500245a)
 
 ### Quest Tracker filters
 
@@ -99,7 +99,7 @@ Each activity has its own artwork choices under **Themes**. Open a gallery to co
 
 Click the chevron on a section header to collapse its contents to a single header; click it again to expand. Campaign/Meta, Normal Quests, World Quests, Bonus Objectives, Task Quests, Profession, and Achievements can be controlled independently. Scenario has no section chevron. Other visible sections move up to fill the space, and each section remembers its state in the active profile. The Quest Tracker header has a separate control for minimizing the entire frame.
 
-[![Quest Tracker sections collapsed and selectively expanded](https://github.com/user-attachments/assets/02b1487b-f7f7-497c-a761-9ebef1998374)](https://github.com/user-attachments/assets/02b1487b-f7f7-497c-a761-9ebef1998374)
+[![Quest Tracker sections collapsed and selectively expanded](https://github.com/user-attachments/assets/be383715-4699-49bf-960c-d6991f1d4e9b)](https://github.com/user-attachments/assets/be383715-4699-49bf-960c-d6991f1d4e9b)
 
 To change which section appears first, use [Frame Settings → Tracker Section Order](https://github.com/rhodan412/RQE/wiki/Settings-and-Controls#tracker-section-order). Move sections with **Up** and **Down**, or restore the original order.
 
