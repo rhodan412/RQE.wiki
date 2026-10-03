@@ -26,7 +26,7 @@ Some guided steps provide a targeting or quest-item action. RQE's macro button c
 
 Highlighted item and spell names in step text can show their in-game tooltip when hovered, helping you identify the item to obtain or the action to use. The image pairs a guided step with its item and spell tooltips.
 
-![RQE linked quest items and spells with tooltips](https://github.com/user-attachments/assets/102bad63-210d-42a5-820e-1a9cd0135ef0)
+![RQE linked quest items and spells with tooltips](https://github.com/user-attachments/assets/5892a54b-3f6e-475e-8088-737b34e58be6)
 
 ## Finding a group
 
