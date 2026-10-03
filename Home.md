@@ -2,7 +2,7 @@
 
 RQE brings quest objectives, guided steps, waypoints, and quest-aware tools into a Quest Helper and a separate Quest Tracker. This wiki is a practical guide to using those tools; the [README](https://github.com/rhodan412/RQE#readme) is the short introduction.
 
-![RQE Quest Helper, NPC and object previews, and Quest Tracker](https://github.com/user-attachments/assets/9f52c4aa-10c9-4441-8726-9548e6ecbeaa)
+![RQE Quest Helper, NPC and object previews, and Quest Tracker](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/questing-at-a-glance.png)
 
 ## Start here
 
