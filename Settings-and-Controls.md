@@ -35,7 +35,7 @@ The Config Window examples below show frame and preview layout, font presets, an
 
 Open **Themes** from AddOn Settings or the Config Window to choose **Basic** or **Azure & Gold**. The two previews show the Quest Helper and Tracker in each theme. Switching themes updates the visible frames without a UI reload; if you are in combat, the change applies when combat ends. The choice belongs to the active profile.
 
-[![RQE Basic and Azure & Gold theme comparison](https://github.com/user-attachments/assets/0c6e9d43-cab9-4af3-acdb-e240cc3edbee)](https://github.com/user-attachments/assets/0c6e9d43-cab9-4af3-acdb-e240cc3edbee)
+[![RQE Basic and Azure & Gold theme comparison](https://github.com/user-attachments/assets/9ba5b5eb-ee3e-4dfa-ae27-bb54fac7b7bb)](https://github.com/user-attachments/assets/9ba5b5eb-ee3e-4dfa-ae27-bb54fac7b7bb)
 
 With Azure & Gold selected, the Themes page also shows separate card-style controls for Follower, Normal, and Heroic dungeons, timed scenarios, Delves, and Torghast. Each group previews its selected artwork and has its own **Reset** button. These choices are saved with the profile; [compare all card styles in the Tracker gallery](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker#azure--gold-card-style-gallery).
 
