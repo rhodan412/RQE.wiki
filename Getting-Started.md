@@ -12,7 +12,7 @@ Supertrack a quest in World of Warcraft, or search for one in RQE's Quest Helper
 
 Not every quest has authored step-by-step guidance. A quest can still appear in the tracker without a detailed RQE route. Searching for a quest does not add it to your quest log.
 
-![RQE quest search by ID and Quest Helper result for an untracked quest](https://github.com/user-attachments/assets/0c514023-5a74-4086-9732-237d65948711)
+![RQE quest search by ID and Quest Helper result for an untracked quest](https://github.com/user-attachments/assets/c9ac9ae5-7b61-41a0-a16f-7e4d524832b8)
 
 *Search by quest title or ID to inspect a quest. The Quest Helper can show guidance even when that quest is not in your log.*
 
