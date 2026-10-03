@@ -15,7 +15,7 @@ The Quest Helper can show the quest name and ID, map and coordinate information,
 
 Supertracking a different quest changes the focus. You can also search for a quest, including one not in your log, to inspect available information. The **C** button clears the Quest Helper; it also closes a quest-linked NPC or object preview. Closing a preview with its own **X** does not clear the quest.
 
-![RQE quest tooltip, Quest Helper, and scrollable step guidance](https://github.com/user-attachments/assets/82d1af4a-d075-4b2f-a67d-d61a340f05e9)
+![RQE quest tooltip, Quest Helper, and scrollable step guidance](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/quest-context-and-guided-steps.png)
 
 ## Quest Tracker
 
