@@ -1,8 +1,8 @@
-
-
 # Quest Helper and Quest Tracker
 
-RQE's two main frames have different jobs:
+Use the Helper for one quest and the Tracker to choose among several. The examples include RQE 12.1.7.0 controls that older versions may lack.
+
+[Previous quest](#return-to-previous-quest) · [Missing items](#what-am-i-missing) · [Notes](#personal-quest-notes) · [Guidance labels](#guidance-coverage) · [Filters](#quest-tracker-filters) · [Scrolling](#scrolling)
 
 | Frame | Primary use |
 | --- | --- |
@@ -11,25 +11,68 @@ RQE's two main frames have different jobs:
 
 ## Quest Helper
 
-The Quest Helper can show the quest name and ID, map and coordinate information, a description and objectives, a **Separate Focus** panel for the active step, and the quest's step list. What appears depends on the quest and available data.
+Supertrack a quest to see its name, ID, objectives, and available directions in the Helper. Hover over the name or ID for rewards and help with the current step. In *The Voidspire*, the tooltip shows which objectives remain and which rewards you can choose.
 
-Supertracking a different quest changes the focus. You can also search for a quest, including one not in your log, to inspect available information. The **C** button clears the Quest Helper; it also closes a quest-linked NPC or object preview. Closing a preview with its own **X** does not clear the quest.
+The **Separate Focus** panel holds the current instruction. In *Gasping Plea*, the first lines tell you where to take the fish. [Scroll inside the panel](#scrolling) to reveal the extra action you need at the water's edge.
 
-![RQE quest tooltip, Quest Helper, and scrollable step guidance](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/quest-context-and-guided-steps.png)
+[![The Voidspire tooltip and Gasping Plea instructions before and after scrolling the step panel](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Quest-Context-and-Guided-Steps.png)](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Quest-Context-and-Guided-Steps.png)
+
+You can also [look up a quest outside your log](https://github.com/rhodan412/RQE/wiki/Getting-Started#find-a-quest-giver). Clearing the Helper with **C** closes its linked previews. Closing a preview with its own **X** leaves the quest in place.
+
+### Return to Previous Quest
+
+After switching quests, hover over the **curved arrow with an exclamation mark** in the Quest Helper header. The tooltip names the previous quest and shows its ID. Click to track it again and bring it back into focus.
+
+RQE remembers one previous quest per character. Previewing a search result leaves that choice intact. If the quest is gone, tracking is still loading, or you're in combat, check the tooltip for the reason. The current quest stays in view if RQE can't switch.
+
+### What am I missing?
+
+Hover over the quest ID, name, or a tracked objective. **What am I missing?** summarizes unfinished work, such as an item count, a location check, or whether you can turn in the quest.
+
+For *It's Called Silvermoon* (93707), the objective shows **3/10 Brilliant Silver Ore**. The tooltip says **7 left** and the current step says **Collect 7**. Those are the same seven pieces. Click the bag in the Helper to compare them with the supplies for your other quests in the [Quest Shopping List](https://github.com/rhodan412/RQE/wiki/Quest-Shopping-List).
+
+[![Three of ten Brilliant Silver Ore collected, seven left in the tooltip and seven to collect in the Helper](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-What-Am-I-Missing.png)](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-What-Am-I-Missing.png)
+
+### Personal quest notes
+
+1. Right-click the quest ID or name in the Quest Helper and choose **Create Personal Note**.
+2. Type your reminder and click **Save**. For *Gasping Plea*, you might write “Use the fish button when you reach the kobyss camp.”
+3. Hover over the ID or name to read the note in the tooltip. For a longer note, choose **Edit Personal Note** to read or change the full text.
+
+[![The Gasping Plea quest menu, Personal Note editor, and saved reminder above the remaining objective](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Personal-Quest-Notes.png)](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Personal-Quest-Notes.png)
+
+Each quest has one account-wide note, shared across characters and profiles. **Delete** followed by **Confirm** removes it for all of them. **Cancel** leaves your saved text alone.
 
 ## Quest Tracker
 
-The Quest Tracker shows watched quests in a compact list with progress and other available details. Use its search and filter controls to find a quest; **Restore** returns from a filtered view. The Quest Tracker and Quest Helper can be shown or hidden independently in settings. The example below also shows a Wowhead link from a quest context menu; see [Quest lookup and reference links](https://github.com/rhodan412/RQE/wiki/Guided-Steps-and-Waypoints#quest-lookup-and-reference-links) for the copy-to-browser workflow.
+Enter a word such as `booterang` and click **Search** to find matching quests in your log, including ones you weren't watching. Click **Restore** beside Search to bring back your pre-search selection. Right-click a quest for **Show Wowhead Link** or **Search Warcraft Wiki**, then [copy the address](https://github.com/rhodan412/RQE/wiki/Guided-Steps-and-Waypoints#quest-lookup-and-reference-links).
 
-![RQE tracker search, quest filters, and Wowhead reference link](https://github.com/user-attachments/assets/f9faa7fc-4b6e-4a00-b5a6-ad1a5500245a)
+[![The Booterang search result, a selected Wowhead URL, and the Quest Tracker filter menu](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Find-Quests-and-References.png)](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Find-Quests-and-References.png)
+
+### Guidance coverage
+
+Look above the objectives in the Tracker or beside the quest ID in the tooltip. The label tells you what help is available. It can change as your quest progresses.
+
+| Label | What it means | Example in the picture |
+| --- | --- | --- |
+| **Live** | Blizzard supplies directions or a waypoint for this active quest on Retail or Classic Forever. | Anchoring the Defense |
+| **Guided** | RQE has written instructions or a destination for the quest. | Test Your Strength |
+| **Partial** | RQE lists the quest, but there are no usable steps or live directions right now. You can still track progress. | Research Console: Exploring the Void |
+
+[![Three Tracker rows with their Live, Guided and Partial labels explained](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Quest-Guidance-Coverage.png)](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Quest-Guidance-Coverage.png)
+
+Use [Smart Tracking](https://github.com/rhodan412/RQE/wiki/Settings-and-Controls#common-choices) to show labels in tooltips, in the Tracker, or only on the supertracked quest in the Tracker.
 
 ### Quest Tracker filters
 
-The filter button opens a compact menu for common tracking choices. **More filters** opens the zone, quest-type, and quest-line choices; **Contribution** appears when RQE Contribution is loaded. The menu and its nested flyouts show quest counts where available.
+Click the **funnel** in the Tracker header. Counts show how many quests match each choice. If you have RQE Contribution loaded, the menu also includes **Contribution**.
 
-[![RQE Quest Tracker filter menu](https://github.com/user-attachments/assets/66b316ab-a766-446a-b285-a2bfae439bb8)](https://github.com/user-attachments/assets/66b316ab-a766-446a-b285-a2bfae439bb8)
+- **Track quests** replaces the current selection of watched quests once. Try **Ready for turn-in** before heading back to town. **Campaign** lets you pick one storyline. **More filters** opens choices by zone, quest type, or quest line.
+- **Automatic** keeps the list updated. Combine categories such as **Daily / Weekly** and **Instance**, or use **Auto-track current zone** on its own. A one-time selection turns automatic filters off. Retail also offers **Meta**, **Meta / Daily / Weekly**, **Auto-track Campaign**, and **Auto-track Meta**.
+- **Restore previous tracking** brings back the saved selection from before the filter change. Use the separate **Restore** beside the search field to undo a text search.
+- **Sorting** explains how RQE orders quests by proximity. **Untrack quest-log quests** removes watches and leaves the quests in your log.
 
-[![RQE Quest Tracker filter flyouts](https://github.com/user-attachments/assets/989ddfc5-667f-4f71-bd9f-afe60e834749)](https://github.com/user-attachments/assets/989ddfc5-667f-4f71-bd9f-afe60e834749)
+[![Compact Track quests and Automatic sections with Campaign and More filters submenus](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Track-Quests-from-Compact-Filters.png)](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Track-Quests-from-Compact-Filters.png)
 
 ### Live scenario stages
 

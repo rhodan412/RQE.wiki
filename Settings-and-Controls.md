@@ -20,7 +20,8 @@ RQE offers both a registered **AddOn Settings** page and a separate **Config Win
 | Change location or dimensions | Frame Settings: screen anchor, offsets, width, and height |
 | Reorder Quest Tracker sections | Frame Settings: **Tracker Section Order**; use **Up**, **Down**, or **Restore default order** |
 | Choose the tracker used in scenarios | Frame Settings: **Mythic/Scenario Mode** |
-| Change preview behavior | Frame Settings: Creature and Object Preview visibility, anchor, offsets, and size |
+| Choose where [guidance labels](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker#guidance-coverage) appear | **Smart Tracking** → **Show guidance coverage in tooltips** and **Show guidance coverage in Quest Tracker**. To limit Tracker labels, enable **Only show tracker coverage for the supertracked quest**. |
+| Change preview behavior | **Frame Settings** → **Creature and Object Preview** → **Show previews on mouseover**. Adjust the anchor, offsets, and size here. |
 | Move through steps manually | Frame Settings: experimental StepIndex Forward/Back Controls |
 | Adjust text | Font Settings |
 | Use a different saved setup | Profiles |

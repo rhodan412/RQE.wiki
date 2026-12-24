@@ -1,6 +1,6 @@
 # NPC and object previews
 
-Some authored quest steps highlight an NPC or object name. Hover the highlighted text in the Quest Helper or Separate Focus panel to open a preview beside the quest guidance. This helps you recognize what to find in the world; not every linked name has a preview.
+In the Quest Helper or Separate Focus panel, hover over a linked NPC name to see who to look for. An object link can show a picture of its surroundings or open a 3D model. The examples below include the model controls in RQE 12.1.7.0.
 
 ![Examples of RQE object and NPC preview windows](https://github.com/user-attachments/assets/971e4536-0a6a-405c-a054-eb6049097337)
 
@@ -8,16 +8,36 @@ Some authored quest steps highlight an NPC or object name. Hover the highlighted
 
 ## Using the preview window
 
-- **NPC links** show a 3D creature model when one is available.
-- **Object links** show an image bundled with RQE when one is available; object images are not fetched live from Blizzard.
-- **Mouse wheel** zooms the preview. **Drag inside the view** to pan it. **Drag the title** to move the whole window.
-- Press the preview's **X** to close it. Hovering a different supported NPC or object replaces the current subject.
+| To do this | Control |
+| --- | --- |
+| Move the whole window | Drag the title bar. |
+| Reposition the subject | Drag inside the preview. |
+| Zoom in or out | Turn the mouse wheel. |
+| Rotate a 3D model | Hold **Shift** and drag. |
+| Face the model forward again | Click the circular arrow. Your zoom and position stay the same. |
+| Close only the viewer | Click its **X**. |
+
+### Interactive NPC Viewer
+
+Hover over a linked NPC name to preview its model. For **Peculiar Fish** (NPC 219430), click either side arrow to turn the fish **45°** at a time, or hold the arrow to keep turning. Zoom in to check its markings.
+
+[![Peculiar Fish from the front, rotated to the side, and zoomed in on its markings](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Interactive-NPC-Viewer.png)](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Interactive-NPC-Viewer.png)
+
+### Interactive 3D Object Viewer
+
+Click a supported **3D object link** in a quest step. For *Olemba Seed Oil*, **Shift-drag down** to look at **Olemba Cones** (object 182541) from above, then scroll to see the outline up close.
+
+[![Olemba Cones in the starting view, rotated to a top view, and enlarged](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Interactive-3D-Object-Viewer.png)](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Interactive-3D-Object-Viewer.png)
+
+### Pictures and preview settings
+
+A **2D object link** can show a picture bundled with RQE, like the valve near the top of this page. Pan and zoom to see the surroundings. Rotation is available on 3D models.
 
 The preview normally closes when the active quest step changes, you focus another quest, or you clear the Quest Helper with **C**. It also closes when the Quest Helper no longer has searched or supertracked quest content. The preview can be disabled, resized, or repositioned under **Creature and Object Preview** in Frame Settings.
 
 ## Object names and IDs
 
-An object link's wording is chosen to make the quest instruction readable. The preview title comes from the descriptive name of RQE's bundled image, so it can differ from the highlighted words in the step. For example, a step might say **[parts on the ground]**, while the preview is titled **Fizzcrank Spare Parts** and shows its numeric object ID.
+The link text describes what to do. A bundled picture can use a different title to help you recognize the object. For example, a step might say **[parts on the ground]** while the picture is titled **Fizzcrank Spare Parts** and shows its numeric object ID.
 
 Author-defined object keys beginning with a letter are only image identifiers. RQE hides those keys in the preview title. They are not Blizzard object IDs.
 

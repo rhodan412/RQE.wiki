@@ -8,13 +8,19 @@
 
 ## Show a quest
 
-Supertrack a quest in World of Warcraft, or search for one in RQE's Quest Helper. The Quest Helper shows the focused quest's details; the Quest Tracker lists watched quests. When RQE has authored guidance for a quest, you can also see its steps, location information, and any associated waypoints or quest-aware actions.
+Supertrack a quest in WoW. The **Quest Helper** focuses on that quest, while the **Quest Tracker** lists the quests you're watching. If you want to find something already in your log, use [Tracker search](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker#quest-tracker).
 
-Not every quest has authored step-by-step guidance. A quest can still appear in the tracker without a detailed RQE route. Searching for a quest does not add it to your quest log.
+## Find a quest giver
 
-![RQE quest search by ID and Quest Helper result for an untracked quest](https://github.com/user-attachments/assets/c9ac9ae5-7b61-41a0-a16f-7e4d524832b8)
+1. Click the **magnifying glass** in the Quest Helper. If you know the quest ID, enter it and click **Track**.
+2. If you only know part of the title, description, or objective, type that text and press **Enter**. Check chat for matches, enter the ID you want, then click **Track**.
+3. For a quest outside your log with a pickup step in RQE's database, look for **step 0**. Hover over the linked NPC name to see [who to look for](https://github.com/rhodan412/RQE/wiki/NPC-and-Object-Previews). If the quest is available to your character, you can follow the [TomTom arrow](https://github.com/rhodan412/RQE/wiki/Guided-Steps-and-Waypoints#waypoints-and-coordinates) with TomTom installed and enabled. Use the **Magic Button** to target the giver nearby when the step offers a targeting macro.
 
-*Search by quest title or ID to inspect a quest. The Quest Helper can show guidance even when that quest is not in your log.*
+[![Searching for quest 86833 and previewing the pickup step for A Bulwark Remade, with Alonsus Faol, a targeting button and TomTom waypoint](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Look-Up-a-Quest-Beyond-Your-Log-Two-Panels.png)](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Look-Up-a-Quest-Beyond-Your-Log-Two-Panels.png)
+
+In this example, **86833** finds *A Bulwark Remade*. The Helper shows Alonsus Faol in Silvermoon City and also says this character has already completed the quest. A lookup lets you inspect the route. It doesn't accept the quest or bypass its prerequisites.
+
+To resume your last active quest, use [Return to Previous Quest](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker#return-to-previous-quest) in the Helper header.
 
 ## Useful first controls
 

@@ -1,8 +1,10 @@
 # Rhodan's Quest Explorer (RQE)
 
-RQE brings quest objectives, guided steps, waypoints, and quest-aware tools into a Quest Helper and a separate Quest Tracker. This wiki is a practical guide to using those tools; the [README](https://github.com/rhodan412/RQE#readme) is the short introduction.
+Use the **Quest Tracker** to choose what to work on and the **Quest Helper** to see the next step. This guide walks through the controls. The [README](https://github.com/rhodan412/RQE#readme) gives a shorter overview.
 
-![RQE Quest Helper, NPC and object previews, and Quest Tracker](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/questing-at-a-glance.png)
+[![The Quest Helper identifies an Olemba Cone and Rakoria while the Tracker lists quests with Live, Guided and Partial coverage](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Questing-at-a-Glance.png)](https://raw.githubusercontent.com/rhodan412/RQE/main/.github/images/12.1.7.0/RQE-Questing-at-a-Glance.png)
+
+**RQE 12.1.7.0 preview.** The updated examples show the new guidance labels, quest notes, return button, and shopping list. If you're playing an earlier version, some of these controls won't be available yet.
 
 ## Start here
 
@@ -15,9 +17,10 @@ RQE brings quest objectives, guided steps, waypoints, and quest-aware tools into
 | Topic | What you'll find |
 | --- | --- |
 | [Getting started](https://github.com/rhodan412/RQE/wiki/Getting-Started) | Installation, first quest, chat commands, and launcher controls |
-| [Quest Helper and Tracker](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker) | What each frame shows, scrolling, searching, clearing, and locking |
-| [Guided steps and waypoints](https://github.com/rhodan412/RQE/wiki/Guided-Steps-and-Waypoints) | Step progression, route markers, macros, and group search |
-| [NPC and object previews](https://github.com/rhodan412/RQE/wiki/NPC-and-Object-Previews) | Hover previews, moving and zooming, and object-image behavior |
+| [Quest Helper and Tracker](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker) | [Return to Previous Quest](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker#return-to-previous-quest), personal notes, guidance labels, and tracking filters |
+| [Guided steps and waypoints](https://github.com/rhodan412/RQE/wiki/Guided-Steps-and-Waypoints) | How to find a quest giver, follow a waypoint, and use the Magic Button |
+| [Quest Shopping List](https://github.com/rhodan412/RQE/wiki/Quest-Shopping-List) | What you still need, how to combine quests, and how to search with Auctionator |
+| [NPC and object previews](https://github.com/rhodan412/RQE/wiki/NPC-and-Object-Previews) | How to inspect a 3D model or view a picture of an object in the world |
 | [Settings and controls](https://github.com/rhodan412/RQE/wiki/Settings-and-Controls) | Both settings interfaces, frame layout, theme, and profiles |
 | [Troubleshooting and compatibility](https://github.com/rhodan412/RQE/wiki/Troubleshooting-and-Compatibility) | Common symptoms, known addon interactions, and reporting a problem |
 

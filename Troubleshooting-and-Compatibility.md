@@ -5,9 +5,13 @@
 | What you see | What to check |
 | --- | --- |
 | No Quest Helper or Tracker | Try `/rqe toggle` or left-click the minimap/Data Broker launcher. Check the frame visibility and **hide when empty** settings. |
-| A quest has no guided steps | RQE's authored routes cover selected quests. You may still see Blizzard's quest details or tracker progress without an RQE step sequence. |
+| A quest has no guided steps | Check the [guidance label](https://github.com/rhodan412/RQE/wiki/Quest-Helper-and-Tracker#guidance-coverage). **Live** uses Blizzard's directions. **Partial** means there are no step directions available right now. |
+| A search shows a quest I can't pick up | A [lookup](https://github.com/rhodan412/RQE/wiki/Getting-Started#find-a-quest-giver) can show a completed quest. Check the character's completion status and prerequisites. |
+| I can't switch back to a quest | Hover over **Return to Previous Quest** for the reason. Wait until combat ends and tracking finishes loading. The quest must still be available to this character. |
+| I can't find the new bag or return button | The examples show RQE 12.1.7.0. Check your installed add-on version. |
+| Auctionator doesn't start a search | Open the Auction House, enable a compatible Auctionator version, and check at least one tradeable shortage. [Review the search steps](https://github.com/rhodan412/RQE/wiki/Quest-Shopping-List#search-with-auctionator). |
 | No direction or waypoint | The active step may not have coordinates, or a map location may not be available. Check that the expected quest and step are focused. |
-| No NPC or object preview | Hover a highlighted link in an authored step and check **Show previews on mouseover** in Frame Settings. Object pictures must be bundled with RQE. |
+| No NPC or object preview | Check **Show previews on mouseover** in Frame Settings. Hover over a linked NPC or click a supported 3D object link. [2D pictures and 3D models](https://github.com/rhodan412/RQE/wiki/NPC-and-Object-Previews) depend on the data available for that link. |
 | A frame will not drag or resize | Right-click it and check whether **position and size** are locked. You can still change numeric layout settings while locked. |
 | The theme looks partly updated | After changing Azure & Gold, use `/reload` so all frames are rebuilt in the chosen style. |
 | No colored scrollbar | It only appears when that panel has content to scroll. The Helper and Separate Focus colored thumbs are shown with Azure & Gold; the Config Window is always themed. |
